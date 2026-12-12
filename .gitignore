@@ -7,3 +7,5 @@ publish/
 *.pdb
 highscore.xml
 highscore.xml.broken
+_*.py
+_*.txt
